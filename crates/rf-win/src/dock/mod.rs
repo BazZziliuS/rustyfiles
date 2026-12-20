@@ -124,6 +124,7 @@ pub mod startpage;
 pub mod startpane;
 pub mod startpins;
 pub mod startrecent;
+pub mod winstart;
 pub mod startuser;
 pub mod status_order;
 pub mod size;
